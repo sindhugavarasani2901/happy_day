@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For My Baby 💗</title>
+  <link rel="stylesheet" href="index.css">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="hearts"></div>
+
+<div id="container">
+
+  <!-- WELCOME -->
+  <div class="page active">
+    <h1>Welcome to the Love Challenge 💕</h1>
+    <p>Daddyluuuu 😘 ready aa?</p>
+    <button onclick="nextPage()">START 💋</button>
+  </div>
+
+  <!-- QUESTIONS -->
+  <div class="page">
+    <p>In which month & year we knew each other?</p>
+    <button onclick="answer(this,true)">Sep 2022</button>
+    <button onclick="answer(this,false)">Oct 2022</button>
+    <button onclick="answer(this,false)">Nov 2022</button>
+    <button onclick="answer(this,false)">Dec 2022</button>
+  </div>
+
+  <div class="page">
+    <p>When did our first kiss happen? 💋</p>
+    <button onclick="answer(this,true)">March</button>
+    <button onclick="answer(this,false)">April</button>
+    <button onclick="answer(this,false)">May</button>
+    <button onclick="answer(this,false)">June</button>
+  </div>
+
+  <div class="page">
+    <p>Who is your favourite person? 😌</p>
+    <button onclick="answer(this,false)">Sindhu</button>
+    <button onclick="answer(this,false)">My Elaka</button>
+    <button onclick="answer(this,true)">My Wife</button>
+    <button onclick="answer(this,false)">My Bujji</button>
+  </div>
+
+  <div class="page">
+    <p>What do I want from you the most? 💖</p>
+    <button onclick="answer(this,false)">I love you</button>
+    <button onclick="answer(this,false)">I miss you</button>
+    <button onclick="answer(this,false)">I wanna hug you</button>
+    <button onclick="answer(this,true)">I wanna spend time with you</button>
+  </div>
+
+  <div class="page">
+    <p>When we went to SRMT Mall first? 🛍️</p>
+    <button onclick="answer(this,false)">Mar 3</button>
+    <button onclick="answer(this,true)">Feb 4</button>
+    <button onclick="answer(this,false)">Feb 7</button>
+    <button onclick="answer(this,false)">Apr 6</button>
+  </div>
+
+  <div class="page">
+    <p>When I wore your shirt for the first time? 👕</p>
+    <button onclick="answer(this,true)">April 25, 2024</button>
+    <button onclick="answer(this,false)">March 26, 2023</button>
+    <button onclick="answer(this,false)">Nov 11, 2025</button>
+    <button onclick="answer(this,false)">April 26, 2023</button>
+  </div>
+
+  <div class="page">
+    <p>
+      What was the color of my mother’s saree <br>
+      when you gave her a ride on your bike? 🛵
+    </p>
+    <button onclick="answer(this,true)">Yellow</button>
+    <button onclick="answer(this,false)">Red</button>
+    <button onclick="answer(this,false)">Green</button>
+    <button onclick="answer(this,false)">Pink</button>
+  </div>
+
+  <!-- RESULT -->
+  <div class="page">
+    <h1>💍 Happy Engagement Day Baby 💖</h1>
+    <p id="score"></p>
+
+    <p class="final-msg">
+      Forget about marks…<br>
+      Just remember I’m always yours 🥹💗
+    </p>
+
+    <button onclick="showWish()">My Wish 💌</button>
+
+    <div id="wish" class="hidden">
+      <p>
+        Enni struggles vachina…<br>
+        enni ups & downs vachina…<br><br>
+
+        manam eppatiki okariki okaru 💖<br><br>
+
+        Ee private engagement ni official ga
+        chesukovali ani korukuntunna…<br><br>
+
+        Anthavaraku nenu<br>
+        neeku thodu ga,<br>
+        neeku nammakamaina bhagaswami la
+        untanu ani promise chesthunna 🥹💍
+      </p>
+    </div>
+  </div>
+
+</div>
+
+<script src="index.js"></script>
+</body>
+</html>
